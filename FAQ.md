@@ -1,1 +1,1 @@
-1. How do I use the IMS-LTI gem to post a grade back to the tool consumer?
+1. How do I implement grade write back (outcomes) using the 2.0 version of the IMS-LTI gem to post a grade back to the tool consumer?
